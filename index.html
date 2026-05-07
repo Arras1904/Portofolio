@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio Pribadi | Muhammad Arrasyid</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-900 text-white font-sans">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-gray-900/90 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="#about"
+               class="text-xl font-bold tracking-tighter uppercase text-blue-500">
+               Muhammad Arrasyid
+            </a>
+
+            <div class="space-x-6 hidden lg:block text-sm font-medium">
+                <a href="#about" class="hover:text-blue-400 transition">Tentang Saya</a>
+                <a href="#experience" class="hover:text-blue-400 transition">Pengalaman</a>
+                <a href="#project" class="hover:text-blue-400 transition">Project</a>
+                <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+                <a href="#certification" class="hover:text-blue-400 transition">Sertifikasi</a>
+
+                <a href="#contact"
+                   class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-lg transition ml-4">
+                   Kontak
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About -->
+    <section id="about"
+             class="min-h-screen flex items-center pt-20 pb-12 bg-gray-900">
+
+        <div class="container mx-auto px-6">
+
+            <div class="flex flex-col md:flex-row items-center gap-12">
+
+                <!-- Foto -->
+                <div class="w-full md:w-5/12 lg:w-4/12"
+                     data-aos="fade-right"
+                     data-aos-duration="1000">
+
+                    <div class="relative group">
+
+                        <div class="absolute -inset-2 bg-gradient-to-r from-blue-600 to-cyan-400 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000">
+                        </div>
+
+                        <div class="relative bg-gray-800 rounded-2xl overflow-hidden aspect-[4/5] border border-gray-700 shadow-2xl">
+
+                            <img src="mine.jpeg"
+                            alt="Foto Profil"
+                            class="object-cover w-full h-full hover:scale-105 transition duration-500">
+
+                            <div class="absolute inset-0 bg-gradient-to-t from-gray-900/60 to-transparent">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deskripsi -->
+                <div class="w-full md:w-7/12 lg:w-8/12"
+                     data-aos="fade-left"
+                     data-aos-duration="1000">
+
+                    <div class="badge">
+                        Personal Portfolio
+                    </div>
+
+                    <h1 class="title">
+                        Saya
+                        <span class="gradient-text">
+                            Muhammad Arrasyid
+                        </span>
+                    </h1>
+
+                    <p class="description">
+                        Seorang mahasiswa
+                        <span class="highlight">
+                            Teknik Informatika
+                        </span>
+                        yang memiliki dedikasi tinggi dalam dunia teknologi.
+                    </p>
+
+                    <p class="description-small">
+                        Saya aktif mempelajari front-end dan back-end development.
+                    </p>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-10">
+
+                        <div class="glass-card p-5 rounded-2xl">
+                            <h4 class="text-3xl font-bold text-white mb-1">2+</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider">
+                                Tahun Kerja
+                            </p>
+                        </div>
+
+                        <div class="glass-card p-5 rounded-2xl">
+                            <h4 class="text-3xl font-bold text-white mb-1">10+</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider">
+                                Proyek Global
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Button -->
+                    <div class="flex flex-wrap gap-4">
+
+                        <a href="#project" class="btn-primary">
+                            Lihat Project
+                        </a>
+
+                        <a href="#contact" class="btn-secondary">
+                            Hubungi Saya
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section-dark">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="section-title">Pengalaman</h2>
+        </div>
+    </section>
+
+    <!-- Project -->
+    <section id="project" class="section-light">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="section-title">Project</h2>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-24 bg-gray-800/50">
+
+    <div class="container mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Skills</h2>
+            <p class="text-gray-400">
+                Beberapa teknologi yang saya kuasai
+            </p>
+        </div>
+
+        <!-- Skill Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Java -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4">☕</div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Java
+                </h3>
+
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Mengembangkan aplikasi desktop menggunakan Java NetBeans dan OOP.
+                </p>
+
+            </div>
+
+            <!-- CSS -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4">🎨</div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    CSS
+                </h3>
+
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Mendesain tampilan website yang responsive dan modern.
+                </p>
+
+            </div>
+
+            <!-- PHP -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4">🐘</div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    PHP
+                </h3>
+
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Membuat website dinamis dan mengelola database menggunakan PHP.
+                </p>
+
+            </div>
+
+            <!-- JavaScript -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4">⚡</div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    JavaScript
+                </h3>
+
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Menambahkan interaksi dan animasi pada website modern.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Sertifikasi -->
+    <section id="certification" class="section-light">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="section-title">Sertifikasi</h2>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-20 bg-gray-950 border-t border-gray-800">
+
+    <div class="container mx-auto px-6">
+
+        <!-- Judul -->
+        <div class="text-center mb-14">
+
+            <h2 class="text-4xl font-bold mb-4">
+                Hubungi Saya
+            </h2>
+
+            <p class="text-gray-400 max-w-xl mx-auto">
+                Saya terbuka untuk diskusi project, kolaborasi, maupun komunikasi profesional lainnya.
+            </p>
+
+        </div>
+
+        <!-- Contact Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Email -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4 text-red-500">
+                <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Email
+                </h3>
+
+                <p class="text-gray-400 mb-4">
+                    arrasyid1904@gmail.com
+                </p>
+
+                <a href="mailto:arrasyid1904@gmail.com"
+                   class="text-blue-400 hover:text-blue-300 transition">
+                   Kirim Email
+                </a>
+
+            </div>
+
+            <!-- Instagram -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4 text-pink-500">
+                <i class="fa-brands fa-instagram"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Instagram
+                </h3>
+
+                <p class="text-gray-400 mb-4">
+                    @syidays
+                </p>
+
+                <a href="https://instagram.com/syidays"
+                   target="_blank"
+                   class="text-pink-400 hover:text-pink-300 transition">
+                   Kunjungi Instagram
+                </a>
+
+            </div>
+
+            <!-- Telepon -->
+            <div class="glass-card p-8 rounded-2xl text-center hover:scale-105 transition duration-300">
+
+                <div class="text-5xl mb-4 text-green-500">
+                <i class="fa-brands fa-whatsapp"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Nomor Telepon
+                </h3>
+
+                <p class="text-gray-400 mb-4">
+                    +62-87887448092
+                </p>
+
+                <a href="https://wa.me/6287887448092"
+                   target="_blank"
+                   class="text-green-400 hover:text-green-300 transition">
+                   Hubungi WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <!-- JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
